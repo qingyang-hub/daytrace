@@ -10,6 +10,24 @@
 @media(min-width:1500px){main{margin-right:auto}.hero{min-height:225px}}
 @media(max-width:1050px){aside{width:165px;padding-inline:12px}main{margin-left:165px;padding-inline:20px}.grid{gap:14px;grid-template-columns:minmax(0,1.65fr) minmax(210px,1fr)}.card{padding:18px}}
 @media(max-width:800px){aside{position:static;width:auto;padding:12px 16px;flex-direction:row;align-items:center;gap:5px;border-bottom:1px solid var(--line)}.brand{padding:0;margin-right:auto;gap:7px}.brand strong{font-size:18px}.brand .eng,.navcap,.local{display:none}.logo{width:32px;height:32px;border-radius:10px}.logo svg.i{width:20px}.nav{width:auto;font-size:12px;padding:8px;margin:0;gap:4px}.nav svg.i{width:15px}main{margin:0;padding:17px}.top{margin-bottom:14px}.hero{min-height:160px;padding:21px}.grid{margin-top:16px}}@media(max-width:620px){.grid{grid-template-columns:1fr}.stack{gap:14px}.nav{padding:7px}.nav svg.i{display:none}.profile{gap:5px}.hero .scene{left:32%;opacity:.65}.hero h1{font-size:25px}.hero p{font-size:12px;max-width:78%}.card h2{font-size:18px}.row{gap:9px}.mark{padding:6px 10px}.week{gap:3px}.note{margin-bottom:4px}}
+</style><style>
+:root{--accent:#8363cc;--accent-strong:#7051b8;--accent-soft:#f0eafa;--text-strong:#49445a;--field-border:#ded9e7;--hero-a:#eee8fb;--hero-b:#ebdff8;--hero-c:#fae3da}
+[data-theme=dark]{--accent:#b397f2;--accent-strong:#c3aafa;--accent-soft:#3b3153;--text-strong:#f4efff;--field-border:#514967;--hero-a:#302945;--hero-b:#3b3150;--hero-c:#463443}
+[data-theme=pink]{--accent:#c7668d;--accent-strong:#a94d72;--accent-soft:#f9e6ef;--text-strong:#5d3045;--field-border:#e7bdce;--hero-a:#fceaf1;--hero-b:#f8dce8;--hero-c:#fde9dc}
+.hero{background:linear-gradient(105deg,var(--hero-a) 10%,var(--hero-b) 55%,var(--hero-c))}
+.nav.active{background:var(--accent-soft);color:var(--accent-strong)}
+.nav:hover,.minor:hover{background:color-mix(in srgb,var(--accent-soft) 70%,var(--surface))}
+.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-strong)}
+.day b,.ring b,.metric b{color:var(--text-strong)}
+.day.sel{background:var(--accent)}.ring{background:conic-gradient(from 0deg,var(--accent) var(--p),color-mix(in srgb,var(--accent-soft) 75%,var(--surface)) 0)}
+.bar{background:color-mix(in srgb,var(--accent-soft) 75%,var(--surface))}.bar i{background:var(--accent)}
+input,select{border-color:var(--field-border)}
+.hero p{color:color-mix(in srgb,var(--ink) 72%,var(--muted))}
+.hero .eng{color:var(--accent-strong)}.hero .eng:before{background:var(--accent)}
+.nav,.profile,.crumb{color:var(--muted)}.crumb b{color:var(--text-strong)}
+.month-cell{background:color-mix(in srgb,var(--surface) 86%,var(--accent-soft))}
+.month-cell small{color:var(--accent-strong)}
+.theme-dot.pink{background:#d8799d}.theme-dot.dark{background:#292333}
 </style></head><body>
 <aside><div class="brand"><div class="logo" data-icon="leaf"></div><div><strong>日迹</strong><div class="eng">DAYTRACE</div></div></div><div class="navcap">个人空间</div><button class="nav active" data-view="home"><span data-icon="grid"></span>打卡工作台</button><button class="nav" data-view="plans"><span data-icon="list"></span>我的计划</button><button class="nav" data-view="month"><span data-icon="chart"></span>月历视图</button><button class="nav" data-view="stats"><span data-icon="chart"></span>打卡统计</button><div class="theme-tools" aria-label="主题切换"><button class="theme-dot lilac active" data-theme-choice="lilac" aria-label="淡紫主题"></button><button class="theme-dot dark" data-theme-choice="dark" aria-label="深色主题"></button><button class="theme-dot pink" data-theme-choice="pink" aria-label="樱粉主题"></button></div><div class="local"><i class="dot"></i> 本机记录 · 私人空间</div></aside>
 <main><div class="top"><div class="crumb">个人空间<span>/</span><b id="location"></b></div><button class="profile" id="accountButton" title="登录同步"><span id="clock"></span><b class="avatar">我</b></button></div>
