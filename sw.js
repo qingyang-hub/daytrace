@@ -1,4 +1,4 @@
-const CACHE = "daytrace-shell-v1";
+const CACHE = "daytrace-shell-v2";
 const ASSETS = [
   "./",
   "./index.html",
