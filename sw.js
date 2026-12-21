@@ -1,5 +1,12 @@
 const CACHE = "daytrace-shell-v1";
-const ASSETS = ["./", "./index.html", "./manifest.json", "./icon.svg"];
+const ASSETS = [
+  "./",
+  "./index.html",
+  "./manifest.json",
+  "./icon.svg",
+  "./windows/android/launchericon-192x192.png",
+  "./windows/android/launchericon-512x512.png"
+];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
